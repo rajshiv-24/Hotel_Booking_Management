@@ -1,0 +1,11 @@
+# frontend
+hotel-ui/node_modules
+hotel-ui/dist
+
+# backend
+hotel-booking/target
+
+# common
+.env
+.idea
+.vscode
