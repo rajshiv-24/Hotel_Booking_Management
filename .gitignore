@@ -5,6 +5,11 @@ hotel-ui/dist
 # backend
 hotel-booking/target
 
+# eclipse
+.classpath
+.project
+.settings/
+
 # common
 .env
 .idea
